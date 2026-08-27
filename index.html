@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flashcard App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>📚 Flashcard App</h1>
+
+    <div>
+        <h2 id="question">What is Java?</h2>
+        <p id="answer" style="display:none;">
+            Java is a programming language.
+        </p>
+
+        <button onclick="showAnswer()">Show Answer</button>
+    </div>
+
+    <br>
+<button onclick="previousCard()">Previous</button>
+<button onclick="nextCard()">Next</button>
+
+    <script>
+        function showAnswer() {
+            document.getElementById("answer").style.display = "block";
+        }
+    </script>
+    <div class="manage">
+    <h2>Manage Flashcards</h2>
+
+    <input type="text" id="newQuestion" placeholder="Enter question">
+    <input type="text" id="newAnswer" placeholder="Enter answer">
+
+    <br><br>
+
+    <button onclick="addCard()">Add Card</button>
+    <button onclick="editCard()">Edit Card</button>
+    <button onclick="deleteCard()">Delete Card</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
